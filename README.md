@@ -12,6 +12,9 @@
 
 -  install the nbextensions static files (classic notebook)
 `jupyter contrib nbextension install --user`
+`jupyter-nbextension install rise --py --sys-prefix`
+`jupyter-nbextension enable rise --py --sys-prefix`
+
 
 -optionally enable a given nbextension (example)
 `jupyter nbextension enable codefolding/main`
